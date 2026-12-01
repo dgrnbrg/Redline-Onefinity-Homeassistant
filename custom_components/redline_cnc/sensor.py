@@ -234,7 +234,6 @@ SENSOR_DESCRIPTIONS: tuple[RedlineCncSensorEntityDescription, ...] = (
         key="feed_rate",
         name="Target Feed Rate",
         icon="mdi:speedometer",
-        state_class=SensorStateClass.MEASUREMENT,
         suggested_display_precision=1,
         value_fn=lambda d: d.feed_rate,
         unit_fn=lambda d: "in/min" if d.units == "imperial" else "mm/min",
